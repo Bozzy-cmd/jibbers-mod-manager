@@ -119,6 +119,15 @@ public sealed class MyMod : Mod
 
 ## Sharing your mod
 
-Share the `.dll` (or a `.zip` with it, plus any files it needs in `UserData\<YourMod>`). Players drag it into the
-Jibbers Mod Manager window, or put it in `<Jibbers>\Mods`, and switch it on in the list. Your mod is yours: share or
+Share the `.dll`, or a `.zip` laid out like the game folder when your mod needs more than one file:
+
+```
+Mods\YourMod.dll              the mod
+UserLibs\SomeLibrary.dll      libraries it uses (found by the loader)
+UserData\YourMod\...          its pictures, sounds and other files (Paths.UserData)
+```
+
+Players drag it into the Jibbers Mod Manager window (or put the files in the game folder) and switch it on in the
+list. A file already in `UserData` is never overwritten, so players keep their settings and saves when they update
+your mod. Your mod is yours: share or
 sell it however you like (see [LICENSE.txt](../LICENSE.txt)).
