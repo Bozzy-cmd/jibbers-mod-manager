@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net8.0</TargetFramework></PropertyGroup>
+  <!-- The mod kit that comes with Jibbers Mod Manager: change the path if Jibbers is installed somewhere else. -->
+  <Import Project="C:\Program Files (x86)\Steam\steamapps\common\Jibbers\JibbersModManager\JibbersModManager.props" />
+</Project>

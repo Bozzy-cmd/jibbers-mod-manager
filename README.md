@@ -32,8 +32,9 @@ every version and marks the one that fits your game.
 
 ## Making mods
 
-Mods for Jibbers Mod Manager are .NET 8 class libraries. The mod kit (`JibbersModManager.props`) comes with Jibbers
-Mod Manager, in `<Jibbers>\JibbersModManager`.
+Mods for Jibbers Mod Manager are .NET 8 class libraries written in C#, with the whole Unity API and the game's own
+classes. The mod kit comes with Jibbers Mod Manager. Start with the **[modding guide](docs/MODDING.md)** and the
+**[example mods](examples)**.
 
 ---
 
