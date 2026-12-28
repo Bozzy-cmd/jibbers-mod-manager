@@ -1,0 +1,19 @@
+Jibbers Mod Manager - mod loader and installer for Jibbers, made by Dropin
+Copyright (c) 2026 Dropin. All rights reserved.
+
+You may:
+- download Jibbers Mod Manager from its official release and use it, free of charge, to play Jibbers with mods;
+- write your own mods that run on Jibbers Mod Manager, and share or sell them however you like (your mods are yours).
+
+You may not, without written permission from Dropin:
+- copy, modify, translate or reuse the source code of Jibbers Mod Manager, in whole or in part, in another project;
+- publish, re-upload or redistribute Jibbers Mod Manager or any build of it, changed or unchanged;
+- sell Jibbers Mod Manager, or include it in anything that is sold;
+- remove or change this notice.
+
+Jibbers Mod Manager and Dropin are not made by, endorsed by or affiliated with the makers of Jibbers or Unity.
+Their names are used only to describe what Jibbers Mod Manager works with. Jibbers and its files belong to their
+owners; Jibbers Mod Manager does not include them. Mods belong to their own authors.
+
+Jibbers Mod Manager is provided "as is", without warranty of any kind. Dropin is not liable for any damage
+or loss arising from its use, including to game installs or save files.
